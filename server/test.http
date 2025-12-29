@@ -1,0 +1,28 @@
+POST http://localhost:5000/appointments
+Content-Type: application/json
+
+{
+    "patient_name": "Vishwa Shah",
+    "phone": "9876543210",
+    "email": "vishwa@test.com",
+    "doctor_name": "Dr. Mehta",
+    "appointment_date": "2025-12-26",
+    "appointment_time": "10:30:00"
+}
+###
+
+GET http://localhost:5000/available-slots/Dr. Mehta/2025-12-26
+###
+
+POST http://localhost:5000/add-doctor
+Content-Type: application/json
+
+{
+  "doctor_name": "Dr. Mehta",
+  "specialization": "General Physician",
+  "start_time": "10:00:00",
+  "end_time": "12:00:00"
+}
+###
+
+GET http://localhost:5000/admin/appointments
